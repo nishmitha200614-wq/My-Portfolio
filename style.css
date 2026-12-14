@@ -1,0 +1,413 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #dce6f1;
+    color: #263b5b;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation */
+
+.navbar {
+    background: #ffffff;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #315b8a;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #34445c;
+    margin-left: 25px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+    color: #2563a6;
+}
+
+/* Home section */
+
+.hero {
+    min-height: 520px;
+    padding: 70px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    background: #dce6f1;
+}
+
+.hero-text {
+    max-width: 600px;
+}
+
+.tag {
+    color: #426b9b;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+    color: #263b5b;
+}
+
+.hero h1 span {
+    color: #315f99;
+}
+
+.hero h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #426b9b;
+}
+
+.hero p {
+    margin-bottom: 25px;
+    color: #52647a;
+}
+
+.hero-image img {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #ffffff;
+    box-shadow: 0 0 25px rgba(38,59,91,0.2);
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background: #315f99;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    margin: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #234875;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    background: transparent;
+    color: #315f99;
+    border: 2px solid #315f99;
+}
+
+/* Cards */
+
+.features {
+    padding: 65px 8%;
+    text-align: center;
+    background: #dce6f1;
+}
+
+.features h2 {
+    font-size: 32px;
+    color: #263b5b;
+}
+
+.section-subtitle {
+    color: #64748b;
+    margin: 10px 0 35px;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 28px;
+    border: 1px solid #c5d3e2;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #426b9b;
+    box-shadow: 0 10px 25px rgba(38,59,91,0.15);
+}
+
+.card h3 {
+    color: #315b8a;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #52647a;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #315f99;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Page heading */
+
+.page-header {
+    text-align: center;
+    padding: 55px 20px;
+    background: #dce6f1;
+}
+
+.page-header h1 {
+    font-size: 38px;
+    color: #263b5b;
+}
+
+.page-header p {
+    color: #526b89;
+}
+
+/* Content */
+
+.content-box {
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 40px;
+    background: #ffffff;
+    border: 1px solid #c5d3e2;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+.content-box h2 {
+    color: #315b8a;
+    margin: 28px 0 15px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #b8cce1;
+}
+
+.content-box p {
+    margin-bottom: 15px;
+    color: #52647a;
+}
+
+/* Tables */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th, td {
+    padding: 14px;
+    border: 1px solid #c5d3e2;
+    text-align: left;
+    color: #34445c;
+}
+
+th {
+    background: #315b8a;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #edf3f9;
+}
+
+/* Skills */
+
+.skill {
+    margin: 18px 0;
+}
+
+.skill p {
+    font-weight: 600;
+    color: #34445c;
+}
+
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.skills-list span {
+    background: #edf3f9;
+    color: #315b8a;
+    padding: 12px 25px;
+    border: 1px solid #b8cce1;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.skill-level {
+    height: 100%;
+    background: #426b9b;
+    border-radius: 10px;
+}
+
+.html { width: 75%; }
+.css { width: 65%; }
+.java { width: 60%; }
+.python { width: 55%; }
+
+/* Resume */
+
+.resume-heading {
+    background: #edf3f9;
+    padding: 25px;
+    border-left: 5px solid #426b9b;
+    border-radius: 6px;
+}
+
+.signature {
+    margin-top: 25px;
+}
+
+.details-list {
+    margin-left: 25px;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    background: #263b5b;
+    color: white;
+    padding: 25px 15px;
+    margin-top: 40px;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+footer p {
+    color: #ffffff;
+    margin: 5px 0;
+}
+
+/* Animations */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: all 0.7s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Mobile responsive */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links a {
+        margin: 5px 10px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 45px 20px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero-image img {
+        width: 210px;
+        height: 210px;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+
+    .content-box {
+        margin: 20px 12px;
+        padding: 20px;
+        overflow-x: auto;
+    }
+
+    .page-header h1 {
+        font-size: 30px;
+    }
+
+    table {
+        min-width: 500px;
+    }
+}
+/* Resume dashboard footer fix */
+
+footer {
+    width: 100%;
+    background: #263b5b;
+    color: #ffffff !important;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 40px;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+footer p,
+footer span,
+footer a {
+    color: #ffffff !important;
+    opacity: 1;
+    visibility: visible;
+}
+
+footer a {
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #dce6f1 !important;
+}
