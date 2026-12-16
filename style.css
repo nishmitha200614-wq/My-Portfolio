@@ -7,10 +7,9 @@
     --border: #C2A9D2;
     --accent: #9875AB;
     --accent-hover: #805E94;
-    --text: #292033;
-    --muted: #55485F;
+    --text: #000000;
+    --muted: #333333;
 }
-
 * {
     margin: 0;
     padding: 0;
@@ -804,41 +803,46 @@ footer {
         break-inside: avoid;
     }
 }
-/* Improved font sizes and readability */
+
+/* Font styling */
 
 body {
     font-size: 17px;
-    color: 	#000000;
+    color: #000000;
     line-height: 1.7;
 }
 
 h1 {
-    font-size: 42px;
-    color: 	#000000;
+    font-size: 44px;
+    color: #000000;
+    font-weight: 700;
 }
 
 h2 {
-    font-size: 30px;
-    color: 	#000000;
+    font-size: 32px;
+    color: #000000;
+    font-weight: 700;
 }
 
 h3 {
-    font-size: 22px;
-    color: 	#000000;
+    font-size: 23px;
+    color: #000000;
+    font-weight: 600;
 }
 
 p {
-    font-size: 19px;
-    color: 	#000000;
+    font-size: 17px;
+    color: #333333;
     line-height: 1.7;
 }
 
 .nav-links a {
-    font-size: 16px;
+    font-size: 17px;
+    color: #000000;
     font-weight: 600;
 }
 
 button, .btn {
-    font-size: 16px;
+    font-size: 17px;
     font-weight: 600;
 }
