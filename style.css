@@ -2,16 +2,15 @@
 
 
 :root {
-    --bg: #111827;
-    --surface: #1F2937;
-    --subtle: #312E4B;
-    --border: #374151;
-    --accent: #A78BFA;
-    --accent-hover: #8B5CF6;
-    --text: #F9FAFB;
-    --muted: #D1D5DB;
+    --bg: #0B192E;
+    --surface: #142D4E;
+    --subtle: #1E3A5F;
+    --border: #29496B;
+    --accent: #38BDF8;
+    --accent-hover: #0EA5E9;
+    --text: #F1F5F9;
+    --muted: #B0C4D8;
 }
-
 
 * {
     margin: 0;
