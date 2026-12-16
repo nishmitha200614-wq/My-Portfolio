@@ -2,14 +2,14 @@
 
 
 :root {
-    --bg: #F2F9FF;
-    --surface: #FFFFFF;
-    --subtle: #DCEEFF;
-    --border: #C7DDF2;
-    --accent: #4A90D9;
-    --accent-hover: #3277BE;
-    --text: #243B53;
-    --muted: #627D98;
+    --bg: #FFFFFF;
+    --surface: #F8F5FF;
+    --subtle: #EEE7FF;
+    --border: #DCD0F5;
+    --accent: #9673D4;
+    --accent-hover: #7955B8;
+    --text: #302744;
+    --muted: #786D89;
 }
 
 * {
