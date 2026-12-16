@@ -432,3 +432,315 @@ footer a:hover {
     background: #5148d8;
     transform: translateY(-3px);
 }
+
+/* RESUME PAGE DESIGN */
+
+.resume-container {
+    max-width: 1050px;
+    width: 90%;
+    margin: 40px auto;
+}
+
+.resume-hero {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 40px;
+    background: #17172f;
+    color: white;
+    border-radius: 18px;
+    margin-bottom: 45px;
+    border: 1px solid #39345f;
+}
+
+.resume-avatar {
+    min-width: 95px;
+    height: 95px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #6c63ff, #a18aff);
+    color: white;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.resume-hero h2 {
+    font-size: 34px;
+    margin: 8px 0;
+}
+
+.resume-hero h3 {
+    color: #a99cff;
+    margin-bottom: 12px;
+}
+
+.resume-hero p {
+    color: #d0cde2;
+    line-height: 1.7;
+}
+
+.resume-tag {
+    color: #a99cff !important;
+    letter-spacing: 2px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.resume-section {
+    margin-bottom: 50px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.section-heading span {
+    color: #8b7cff;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.section-heading h2 {
+    margin: 0;
+}
+
+.resume-panel {
+    background: #f4f3ff;
+    padding: 25px;
+    border-radius: 14px;
+    border-left: 4px solid #6c63ff;
+    line-height: 1.8;
+}
+
+/* EDUCATION */
+
+.education-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.education-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #e4e0ff;
+    box-shadow: 0 5px 18px rgba(30, 25, 80, 0.07);
+    transition: 0.3s;
+}
+
+.education-card:hover,
+.project-card:hover,
+.profile-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(30, 25, 80, 0.12);
+}
+
+.education-year {
+    color: #7668db;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.education-card h3 {
+    margin: 15px 0 10px;
+    color: #242344;
+}
+
+.education-card p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.marks {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin-top: 20px;
+    color: #6c63ff;
+}
+
+.marks strong {
+    font-size: 29px;
+}
+
+.marks span {
+    color: #777;
+    font-size: 13px;
+}
+
+/* SKILLS */
+
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.skills-list span {
+    padding: 10px 20px;
+    background: #17172f;
+    color: white;
+    border-radius: 25px;
+    font-size: 14px;
+}
+
+/* PROJECTS */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.project-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #e5e1ff;
+    box-shadow: 0 5px 18px rgba(30, 25, 80, 0.06);
+    transition: 0.3s;
+}
+
+.project-number {
+    color: #8173ed;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.project-card h3 {
+    color: #242344;
+    margin: 15px 0;
+}
+
+.project-card p {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+.project-tech {
+    display: inline-block;
+    background: #efedff;
+    color: #6255c7;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+/* ACHIEVEMENTS */
+
+.achievement-list {
+    padding-left: 22px;
+}
+
+.achievement-list li {
+    margin-bottom: 12px;
+}
+
+/* SOCIAL PROFILES */
+
+.profile-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.profile-card {
+    background: #17172f;
+    color: white;
+    text-decoration: none;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #39345f;
+    transition: 0.3s;
+}
+
+.profile-card > span {
+    color: #a99cff;
+    font-size: 13px;
+}
+
+.profile-card h3 {
+    margin: 18px 0 8px;
+}
+
+.profile-card p {
+    color: #c5c3d8;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.profile-card b {
+    color: #a99cff;
+    font-size: 13px;
+}
+
+/* CONTACT */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 18px;
+}
+
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #17172f;
+    color: white;
+    text-decoration: none;
+    padding: 22px;
+    border-radius: 14px;
+    border: 1px solid #39345f;
+    transition: 0.3s;
+}
+
+.contact-card:hover {
+    border-color: #8b7cff;
+    transform: translateY(-4px);
+}
+
+.contact-symbol {
+    font-size: 26px;
+    color: #a99cff;
+}
+
+.contact-card h3 {
+    margin-bottom: 6px;
+}
+
+.contact-card p {
+    color: #c5c3d8;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.contact-card b {
+    margin-left: auto;
+    color: #a99cff;
+}
+
+@media (max-width: 600px) {
+    .resume-hero {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px;
+    }
+
+    .resume-hero h2 {
+        font-size: 27px;
+    }
+
+    .section-heading h2 {
+        font-size: 21px;
+    }
+}
