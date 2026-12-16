@@ -3,13 +3,13 @@
 
 :root {
     --bg: #FFFFFF;
-    --surface: #F8F5FF;
-    --subtle: #EEE7FF;
-    --border: #DCD0F5;
-    --accent: #9673D4;
-    --accent-hover: #7955B8;
-    --text: #302744;
-    --muted: #786D89;
+    --surface: #F2F7FC;
+    --subtle: #E1ECF7;
+    --border: #C5D8EA;
+    --accent: #6495C8;
+    --accent-hover: #477BAF;
+    --text: #26384A;
+    --muted: #718398;
 }
 
 * {
