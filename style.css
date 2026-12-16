@@ -1,15 +1,17 @@
 /* ===== BASE ===== */
 
+
 :root {
     --bg: #FFFFFF;
-    --surface: #F0EAF5;
-    --subtle: #DED1E8;
-    --border: #C2A9D2;
-    --accent: #9875AB;
-    --accent-hover: #805E94;
+    --surface: #E8DDE8;
+    --subtle: #D3BFD3;
+    --border: #BDA5BD;
+    --accent: #896585;
+    --accent-hover: #704D6D;
     --text: #000000;
     --muted: #333333;
 }
+
 * {
     margin: 0;
     padding: 0;
