@@ -848,3 +848,15 @@ button, .btn {
     font-size: 17px;
     font-weight: 600;
 }
+body {
+    background-color: #FFFFFF !important;
+    color: #000000 !important;
+}
+
+.navbar {
+    background-color: #E2EBE9 !important;
+}
+
+.card, .project-card, .education-card {
+    background-color: #C4D7D3 !important;
+}
