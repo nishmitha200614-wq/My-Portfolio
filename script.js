@@ -23,13 +23,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
     /* ---------- Resume page only ---------- */
 
-    // Download as PDF (opens the print dialog; choose "Save as PDF")
-    var printBtn = document.getElementById("print-btn");
-    if (printBtn) {
-        printBtn.addEventListener("click", function () {
-            window.print();
-        });
-    }
 
     // Highlight the current section in the jump bar
     var jumpLinks = document.querySelectorAll(".resume-nav a");
