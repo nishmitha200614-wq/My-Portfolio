@@ -7,8 +7,8 @@
     --border: #C2A9D2;
     --accent: #9875AB;
     --accent-hover: #805E94;
-    --text: #382D40;
-    --muted: #75677D;
+    --text: #292033;
+    --muted: #55485F;
 }
 
 * {
@@ -803,4 +803,42 @@ footer {
     .resume-hero {
         break-inside: avoid;
     }
+}
+/* Improved font sizes and readability */
+
+body {
+    font-size: 17px;
+    color: #292033;
+    line-height: 1.7;
+}
+
+h1 {
+    font-size: 42px;
+    color: #292033;
+}
+
+h2 {
+    font-size: 30px;
+    color: #34283F;
+}
+
+h3 {
+    font-size: 22px;
+    color: #40334B;
+}
+
+p {
+    font-size: 17px;
+    color: #55485F;
+    line-height: 1.7;
+}
+
+.nav-links a {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+button, .btn {
+    font-size: 16px;
+    font-weight: 600;
 }
