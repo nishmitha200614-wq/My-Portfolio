@@ -19,29 +19,42 @@
 </nav>
 
 <section class="page-header">
-    <p class="resume-tag">MY PROFILE</p>
     <h1>My Resume</h1>
-    <p>My journey, skills, education and achievements.</p>
+    <p>My education, skills, projects and achievements.</p>
 </section>
+
+<!-- JUMP BAR -->
+<nav class="resume-nav" aria-label="Resume sections">
+    <a href="#objective">Objective</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#connect">Connect</a>
+    <a href="#contact">Contact</a>
+</nav>
 
 <main class="resume-container">
 
     <!-- INTRODUCTION -->
     <section class="resume-hero">
-        <div class="resume-avatar">N</div>
+        <div class="resume-avatar" aria-hidden="true">N</div>
         <div>
-            <p class="resume-tag">HELLO, I'M</p>
             <h2>Nishmitha</h2>
             <h3>Student | Aspiring Developer</h3>
             <p>
                 Passionate about technology, programming and
                 developing creative solutions through code.
             </p>
+            <div class="resume-actions">
+                <button type="button" class="btn" id="print-btn">Download as PDF</button>
+                <a href="mailto:nishmitha200614@gmail.com" class="btn btn-outline">Email me</a>
+            </div>
         </div>
     </section>
 
     <!-- CAREER OBJECTIVE -->
-    <section class="resume-section">
+    <section class="resume-section" id="objective">
         <div class="section-heading"><h2>Career Objective</h2></div>
         <div class="resume-panel">
             <p>
@@ -54,7 +67,7 @@
     </section>
 
     <!-- EDUCATION -->
-    <section class="resume-section">
+    <section class="resume-section" id="education">
         <div class="section-heading"><h2>Education</h2></div>
 
         <div class="education-grid">
@@ -82,7 +95,7 @@
     </section>
 
     <!-- SKILLS -->
-    <section class="resume-section">
+    <section class="resume-section" id="skills">
         <div class="section-heading"><h2>Technical Skills</h2></div>
         <div class="resume-panel">
             <div class="skills-list">
@@ -95,12 +108,11 @@
     </section>
 
     <!-- PROJECTS -->
-    <section class="resume-section">
+    <section class="resume-section" id="projects">
         <div class="section-heading"><h2>Projects</h2></div>
 
         <div class="project-grid">
             <div class="project-card">
-                <span class="project-number">Project 1</span>
                 <h3>Library Management System</h3>
                 <p>Developed a web-based application to manage library operations.</p>
                 <p>Implemented book adding, searching, issuing, returning and deleting functionalities.</p>
@@ -108,7 +120,6 @@
             </div>
 
             <div class="project-card">
-                <span class="project-number">Project 2</span>
                 <h3>ShopEase – E-commerce Web Application</h3>
                 <p>Developed a full-stack e-commerce web application using Django.</p>
                 <p>Implemented user authentication, product listing, shopping cart and checkout functionalities.</p>
@@ -116,7 +127,6 @@
             </div>
 
             <div class="project-card">
-                <span class="project-number">Project 3</span>
                 <h3>Project Manager – Task Management System</h3>
                 <p>Developed a collaborative web application for managing projects and tasks.</p>
                 <p>Implemented task assignment, status tracking, project creation and user authentication.</p>
@@ -126,7 +136,7 @@
     </section>
 
     <!-- ACHIEVEMENTS -->
-    <section class="resume-section">
+    <section class="resume-section" id="achievements">
         <div class="section-heading"><h2>Achievements</h2></div>
         <div class="resume-panel">
             <ul class="achievement-list">
@@ -137,7 +147,7 @@
     </section>
 
     <!-- SOCIAL LINKS -->
-    <section class="resume-section">
+    <section class="resume-section" id="connect">
         <div class="section-heading"><h2>Connect With Me</h2></div>
 
         <div class="profile-grid">
@@ -162,17 +172,17 @@
     </section>
 
     <!-- CONTACT -->
-    <section class="resume-section">
+    <section class="resume-section" id="contact">
         <div class="section-heading"><h2>Contact Information</h2></div>
 
         <div class="contact-grid">
             <a href="mailto:nishmitha200614@gmail.com" class="contact-card">
-                <span class="contact-symbol">✉</span>
+                <span class="contact-symbol" aria-hidden="true">✉</span>
                 <div>
                     <h3>Email</h3>
                     <p>nishmitha200614@gmail.com</p>
                 </div>
-                <b>↗</b>
+                <b aria-hidden="true">↗</b>
             </a>
         </div>
     </section>
